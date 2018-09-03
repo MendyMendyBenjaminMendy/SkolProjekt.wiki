@@ -1,8 +1,8 @@
-**wiki**
+**Wiki**
 
 * [Home](https://github.com/MendyMendyBenjaminMendy/SkolProjekt/wiki)
 
-**Getting Started on Windows**
+**De Olika Sidorna**
 
 * [Första Projektet](https://github.com/MendyMendyBenjaminMendy/SkolProjekt/wiki/_new)
 * [Andra Projektet]
