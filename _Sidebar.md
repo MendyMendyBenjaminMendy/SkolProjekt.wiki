@@ -1,11 +1,10 @@
-Startsida
+**wiki**
 
-Uppgift 1
+*[Home](https://github.com/MendyMendyBenjaminMendy/SkolProjekt/wiki)
 
-Uppgift 2
+**Getting Started on Windows**
 
-Uppgift 3
-
-Uppgift 4
-
-Uppgift 5
+*
+*
+*
+*
