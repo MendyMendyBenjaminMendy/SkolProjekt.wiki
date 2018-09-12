@@ -2,9 +2,9 @@ Välkommen till min personliga wikisida, här kommer det finnas material från o
 
 Här är de viktigaste projekten:
 <ul>
-<li>Religionsuppsats</li>
-<li>Litteraturhistoria</li>
+<li><a href="https://github.com/MendyMendyBenjaminMendy/SkolProjekt/blob/master/Religionsuppsats.docx">Religionsuppsats</a></li>
+<li><a href="https://github.com/MendyMendyBenjaminMendy/SkolProjekt/blob/master/Litteraturanalys%20-%20De%20tre%20musket%C3%B6rerna.docx">Litteraturhistoria</a></li>
 <li>Industrialiseringen</li>
-<li>Labbrapport</li>
+<li><a href="https://github.com/MendyMendyBenjaminMendy/SkolProjekt/blob/master/Labbrapport.docx">Labbrapport</a></li>
 <li>Biblioteksuppgift</li>
 </ul>
